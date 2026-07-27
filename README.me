@@ -1,0 +1,64 @@
+# 🏋️ Go Gym Tracker - Projet 2
+
+Gestionnaire de séances de musculation en Go avec interfaces, polymorphisme et packages.
+
+## 🎯 Objectif
+Créer un programme de suivi de séances de musculation en utilisant les **interfaces**, le **polymorphisme** et les **packages** en Go.
+
+## 📁 Structure
+
+go-gym-tracker/
+├── go.mod
+├── main.go
+├── exercice/
+│ └── exercice.go
+└── seance/
+└── seance.go
+
+
+## 🚀 Fonctionnalités
+- ✅ 3 exercices : Squat, Dips, Tractions
+- ✅ Calcul des calories brûlées
+- ✅ Moniteur en arrière-plan (goroutine)
+- ✅ Arrêt propre avec `q`
+
+## 🛠️ Installation
+```bash
+git clone https://github.com/ton-utilisateur/go-gym-tracker.git
+cd go-gym-tracker
+go run main.go
+
+🎮 Commandes
+Commande	Action
+q	Quitter le programme
+📊 Exemple de sortie
+
+🏋️‍♂️ SÉANCE : Séance Épaules & Dos
+=========================
+1. 🏋️ Squat: 12 reps à 100 kg - 125 cal
+2. 💪 Dips: 10 reps à 15 kg - 22 cal
+3. 🤸 Tractions: 8 reps au poids du corps - 16 cal
+📊 TOTAL CALORIES : 163
+
+🚀 Tapez 'q' pour quitter
+⏰ [MONITEUR] Calories : 163
+> q
+💾 Moniteur arrêté
+👋 À demain !
+
+🧠 Concepts abordés
+✅ Interfaces (Exercice)
+
+✅ Polymorphisme (Executer())
+
+✅ Packages (exercice/, seance/)
+
+✅ Composition (Seance contient []Exercice)
+
+✅ Pointeurs (*Seance)
+
+✅ Goroutines (moniteur en arrière-plan)
+
+✅ Channels (stop)
+
+✅ Select
